@@ -1,4 +1,4 @@
-As described [here](https://docs.google.com/a/creativecommons.org/document/d/16XMIIvy_cz191l6KosgUMFtUK7lTdlzKme3WskwiuSA/edit#bookmark=id.ccwk4pzfcpem), one of the major components of this work involves directly working with a small group of companies and institutions to develop their own open business model. The process for doing this work with each of the participants is a work in progress, as we begin to identify the needs of the participants and the way in which the collaborative process develops. However, we also want to set out some basic parameters, so that CC and the participants have an idea of what to expect from the process. 
+As described [here](https://docs.google.com/a/creativecommons.org/document/d/16XMIIvy_cz191l6KosgUMFtUK7lTdlzKme3WskwiuSA/edit#bookmark=id.ccwk4pzfcpem), one of the major components of this work involves directly working with a small group of companies and institutions to develop their own open business model. The process for doing this work with each of the participants will in many ways be a work in progress, which we will adjust and improve as we go. However, we do want to set out some basic parameters, so that CC and the participants have an idea of what to expect from the process. 
 
 We expect the process to take no more than 6 months. It will include the following stages and steps. 
 
@@ -13,7 +13,7 @@ Phase 2: analysis & collaboration
 Phase 3: finalize
 +  CC and participant will collaboratively decide on a final version of the open business model canvas that best represents the existing or future model of the participant (typically via email and 1-2 video chats)
 
-Throughout the process, CC and participant will each publicly share their drafts of the participant's business model canvas and thoughts about what is and is not working about the process. These drafts and learnings should be shared via the open business models Google+ community created by CC wherever possible in order to help refine the canvas and this process for future participants. 
+Throughout the process, CC and participant will each publicly share their drafts of the participant's business model canvas and thoughts about what is and is not working about the process. These drafts and learnings should be shared through the open business models Google+ community created by CC wherever possible in order to help refine the canvas and this process for future participants. 
 
 **Official list of selected participants:**  
 OpenWords  
